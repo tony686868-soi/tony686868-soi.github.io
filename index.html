@@ -1,0 +1,714 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>NUTRIVITA.PH ONLINE SHOP | Official Business Website</title>
+  <meta name="description" content="NUTRIVITA.PH ONLINE SHOP is a registered business name in the Philippines, owned by ALFRED GUERRERO CABUGUAS and operating as an online shop." />
+
+  <!-- If Meta provides a domain verification meta tag, paste it below this line. -->
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --secondary: #334155;
+      --muted: #64748b;
+      --accent: #1d4ed8;
+      --accent-light: #dbeafe;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --border: #e2e8f0;
+      --success: #166534;
+      --success-bg: #dcfce7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--primary);
+      background: var(--bg);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 0;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 0.2px;
+    }
+
+    .logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+      flex-wrap: wrap;
+    }
+
+    .hero {
+      padding: 86px 0;
+      background: linear-gradient(135deg, #eff6ff 0%, #ffffff 60%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.1;
+      margin-bottom: 18px;
+      letter-spacing: -1px;
+    }
+
+    h2 {
+      font-size: 32px;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: var(--secondary);
+      margin-bottom: 28px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      padding: 13px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      border: 0;
+    }
+
+    .button:hover {
+      text-decoration: none;
+      opacity: 0.92;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    .verification-card {
+      border-left: 5px solid var(--accent);
+    }
+
+    .status {
+      display: inline-block;
+      background: var(--success-bg);
+      color: var(--success);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    section {
+      padding: 68px 0;
+    }
+
+    section.white {
+      background: var(--white);
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 780px;
+      margin-bottom: 30px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .info-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .info-item {
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-item:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .label {
+      font-weight: 700;
+      color: var(--secondary);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .info-row {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 14px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-row:last-child {
+      border-bottom: 0;
+    }
+
+    .info-label {
+      font-weight: 700;
+      color: var(--secondary);
+    }
+
+    ul {
+      padding-left: 22px;
+      margin-top: 14px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .note {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      padding: 16px;
+      border-radius: 14px;
+      margin-top: 18px;
+    }
+
+    footer {
+      background: var(--primary);
+      color: var(--white);
+      padding: 34px 0;
+      font-size: 14px;
+    }
+
+    footer p {
+      color: #cbd5e1;
+      margin-top: 8px;
+    }
+
+    footer a {
+      color: #bfdbfe;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid,
+      .grid-3,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .info-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">NV</div>
+        <span>NUTRIVITA.PH ONLINE SHOP</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#registration">Registration</a>
+        <a href="#business-info">Business Info</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Official Business Website</span>
+          <h1>NUTRIVITA.PH ONLINE SHOP</h1>
+          <p>
+            NUTRIVITA.PH ONLINE SHOP is a registered business name in the Philippines,
+            issued to ALFRED GUERRERO CABUGUAS and operating as an online shop.
+          </p>
+          <a class="button" href="#contact">Contact Our Business</a>
+        </div>
+
+        <div class="card verification-card">
+          <span class="status">Registered Business Information</span>
+          <h2>Business Verification Details</h2>
+
+          <div class="info-list" style="margin-top: 18px;">
+            <div class="info-item">
+              <span class="label">Registered Business Name</span>
+              NUTRIVITA.PH ONLINE SHOP
+            </div>
+
+            <div class="info-item">
+              <span class="label">Registered Owner / Taxpayer</span>
+              ALFRED GUERRERO CABUGUAS
+            </div>
+
+            <div class="info-item">
+              <span class="label">Official Business Email</span>
+              <a href="mailto:support@afire.ltd">support@afire.ltd</a>
+            </div>
+
+            <div class="info-item">
+              <span class="label">Official Website</span>
+              <a href="https://afire.ltd">https://afire.ltd</a>
+            </div>
+
+            <div class="info-item">
+              <span class="label">Official Phone Number</span>
+              0927 392 8206 / +63 927 392 8206
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>About Our Business</h2>
+        <p class="section-intro">
+          This website is the official business website of NUTRIVITA.PH ONLINE SHOP.
+          It is used for official business information, customer support, platform
+          verification, partner communication, and business inquiries.
+        </p>
+
+        <div class="card">
+          <p>
+            NUTRIVITA.PH ONLINE SHOP operates in the field of online retail and
+            e-commerce. The business provides product information, online customer
+            communication, order support, and related business services.
+          </p>
+
+          <ul>
+            <li>Business type: Online shop</li>
+            <li>Business location: Las Piñas City, Philippines</li>
+            <li>Scope of business name registration: National</li>
+            <li>Registered owner: ALFRED GUERRERO CABUGUAS</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="registration" class="white">
+      <div class="container">
+        <h2>Business Registration</h2>
+        <p class="section-intro">
+          The following details are based on the business registration and local
+          business permit information of NUTRIVITA.PH ONLINE SHOP.
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>DTI Business Name Registration</h3>
+
+            <div class="info-list">
+              <div class="info-item">
+                <span class="label">Business Name</span>
+                NUTRIVITA.PH ONLINE SHOP
+              </div>
+
+              <div class="info-item">
+                <span class="label">Scope</span>
+                NATIONAL
+              </div>
+
+              <div class="info-item">
+                <span class="label">Issued To</span>
+                ALFRED GUERRERO CABUGUAS
+              </div>
+
+              <div class="info-item">
+                <span class="label">Business Name No.</span>
+                8084089
+              </div>
+
+              <div class="info-item">
+                <span class="label">Validity</span>
+                April 06, 2026 to April 06, 2031
+              </div>
+
+              <div class="info-item">
+                <span class="label">Certificate Issued Date</span>
+                April 06, 2026
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Business License and Mayor's Permit</h3>
+
+            <div class="info-list">
+              <div class="info-item">
+                <span class="label">Issuing Office</span>
+                Business Permits & Licensing Office, Las Piñas City
+              </div>
+
+              <div class="info-item">
+                <span class="label">Taxpayer / Corporate Name</span>
+                CABUGUAS, ALFRED GUERRERO
+              </div>
+
+              <div class="info-item">
+                <span class="label">Business Trade Name</span>
+                NUTRIVITA.PH ONLINE SHOP
+              </div>
+
+              <div class="info-item">
+                <span class="label">Nature of Business</span>
+                ONLINE SHOP
+              </div>
+
+              <div class="info-item">
+                <span class="label">Permit Issue Date</span>
+                May 07, 2026
+              </div>
+
+              <div class="info-item">
+                <span class="label">Valid Until</span>
+                December 31, 2026
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="note">
+          Note: The business name is registered as NUTRIVITA.PH ONLINE SHOP, while
+          the registered owner / taxpayer is ALFRED GUERRERO CABUGUAS. Both names
+          are displayed on this website for official verification purposes.
+        </div>
+      </div>
+    </section>
+
+    <section id="business-info">
+      <div class="container">
+        <h2>Official Business Information</h2>
+        <p class="section-intro">
+          These are the official business details for NUTRIVITA.PH ONLINE SHOP.
+        </p>
+
+        <div class="card">
+          <div class="info-row">
+            <div class="info-label">Registered Business Name</div>
+            <div>NUTRIVITA.PH ONLINE SHOP</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Registered Owner / Taxpayer</div>
+            <div>ALFRED GUERRERO CABUGUAS</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Business Trade Name</div>
+            <div>NUTRIVITA.PH ONLINE SHOP</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Business Name No.</div>
+            <div>8084089</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Nature of Business</div>
+            <div>ONLINE SHOP</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Date Established</div>
+            <div>February 19, 2024</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Registered Business Address</div>
+            <div>L4 B26 ASTER ST., TS CRUZ SUBD., ALMANZA DOS, LAS PIÑAS CITY, PHILIPPINES</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Capital</div>
+            <div>PHP 100,000.00</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Business Area</div>
+            <div>07.00 SQM</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Number of Employee</div>
+            <div>1</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Official Phone Number</div>
+            <div>0927 392 8206 / +63 927 392 8206</div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Official Business Email</div>
+            <div><a href="mailto:support@afire.ltd">support@afire.ltd</a></div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-label">Official Website</div>
+            <div><a href="https://afire.ltd">https://afire.ltd</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="operations" class="white">
+      <div class="container">
+        <h2>Business Activities</h2>
+        <p class="section-intro">
+          NUTRIVITA.PH ONLINE SHOP conducts online business activities and supports
+          customers through official digital communication channels.
+        </p>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>Online Retail</h3>
+            <p>
+              We operate as an online shop, providing product information and online
+              customer support for customers in the Philippines.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Customer Support</h3>
+            <p>
+              We assist customers through official contact channels, including business
+              email and phone communication.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Business Communication</h3>
+            <p>
+              We use this website for business verification, partner inquiries, and
+              official company communication.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="verification">
+      <div class="container">
+        <h2>Verification Notice</h2>
+        <p class="section-intro">
+          This page is provided to help customers, partners, and online platforms verify
+          the official business identity and contact details of NUTRIVITA.PH ONLINE SHOP.
+        </p>
+
+        <div class="card">
+          <p>
+            NUTRIVITA.PH ONLINE SHOP is a registered business name in the Philippines.
+            The business is issued to ALFRED GUERRERO CABUGUAS and operates as an
+            online shop in Las Piñas City.
+          </p>
+
+          <p style="margin-top: 14px;">
+            For official verification or business-related inquiries, please contact us
+            through our official business email:
+            <a href="mailto:support@afire.ltd">support@afire.ltd</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="white">
+      <div class="container">
+        <h2>Privacy Notice</h2>
+
+        <div class="card">
+          <p>
+            NUTRIVITA.PH ONLINE SHOP respects the privacy of customers, partners, and
+            website visitors. Information received through our official communication
+            channels is used only for business communication, customer support,
+            verification, and operational purposes.
+          </p>
+
+          <p style="margin-top: 14px;">
+            For privacy-related requests, please contact us at
+            <a href="mailto:support@afire.ltd">support@afire.ltd</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p class="section-intro">
+          Please use the official contact details below for business inquiries,
+          customer support, and verification requests.
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Official Business Contact</h3>
+
+            <p style="margin-top: 12px;">
+              <strong>NUTRIVITA.PH ONLINE SHOP</strong><br />
+              Registered Owner: ALFRED GUERRERO CABUGUAS<br />
+              L4 B26 ASTER ST., TS CRUZ SUBD., ALMANZA DOS,<br />
+              LAS PIÑAS CITY, PHILIPPINES
+            </p>
+
+            <p style="margin-top: 14px;">
+              Phone: 0927 392 8206 / +63 927 392 8206<br />
+              Email: <a href="mailto:support@afire.ltd">support@afire.ltd</a>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Email Our Business</h3>
+
+            <p style="margin-top: 12px;">
+              For official communication, please email us directly using our business
+              email address.
+            </p>
+
+            <p style="margin-top: 18px;">
+              <a class="button" href="mailto:support@afire.ltd">Send Email</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>NUTRIVITA.PH ONLINE SHOP</strong>
+
+      <p>
+        Registered Business Name: NUTRIVITA.PH ONLINE SHOP |
+        Registered Owner / Taxpayer: ALFRED GUERRERO CABUGUAS |
+        Business Name No.: 8084089
+      </p>
+
+      <p>
+        Address: L4 B26 ASTER ST., TS CRUZ SUBD., ALMANZA DOS, LAS PIÑAS CITY, PHILIPPINES
+      </p>
+
+      <p>
+        Phone: 0927 392 8206 / +63 927 392 8206 |
+        Email: <a href="mailto:support@afire.ltd">support@afire.ltd</a>
+      </p>
+
+      <p>
+        Official Website: <a href="https://afire.ltd">https://afire.ltd</a>
+      </p>
+
+      <p>
+        © 2026 NUTRIVITA.PH ONLINE SHOP. All rights reserved.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
+```
